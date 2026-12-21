@@ -2,6 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>
+    if (location.pathname.endsWith('.html')) {
+      var p = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
+      history.replaceState(null, '', p + location.search + location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Primary Meta -->
@@ -41,7 +47,8 @@
 
   <link rel="icon" type="image/png" href="photos/GianniNotesLogo.png">
   <link rel="apple-touch-icon" href="photos/GianniNotesLogo.png">
-  <title>gianninspire</title>
+  <title>gianninspire | Free Tools to Become Your Best Version</title>
+  <link rel="canonical" href="https://gianninspire.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
@@ -1316,7 +1323,7 @@
     <p class="products-sub">Every resource is free. Every one has one job: make the next right action obvious.</p>
     <div class="products-grid">
       <div class="product-card">
-        <a href="planner.html" class="product-card-link">
+        <a href="/planner" class="product-card-link">
           <div class="product-card-image-wrap">
             <img src="photos/FlowFocusPlanner-nobg.png" alt="Flow Focus Planner" class="product-card-img" />
             <div class="product-card-badge">FREE</div>
@@ -1330,7 +1337,7 @@
         </a>
       </div>
       <div class="product-card">
-        <a href="books.html" class="product-card-link">
+        <a href="/books" class="product-card-link">
           <div class="product-card-image-wrap">
             <img src="photos/FoundationStack-nobg.png" alt="The Foundation Stack" class="product-card-img" />
             <div class="product-card-badge">FREE</div>

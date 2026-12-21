@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>
+    if (location.pathname.endsWith('.html')) {
+      var p = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
+      history.replaceState(null, '', p + location.search + location.hash);
+    }
+  </script>
+  <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="photos/GianniNotesLogo.png">
   <link rel="apple-touch-icon" href="photos/GianniNotesLogo.png">
@@ -678,7 +685,7 @@
 
   <!-- NAV -->
   <nav class="nav">
-    <a href="index.html" class="nav-brand">
+    <a href="/" class="nav-brand">
       <img src="photos/GianniNotesLogo.png" alt="gianninspire logo" class="nav-brand-icon">
       <span class="nav-logo">gianninspire</span>
     </a>
